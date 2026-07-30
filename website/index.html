@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeFood TV — O canal da gastronomia e do negócio de restaurantes</title>
+  <meta name="description" content="WeFood TV é o canal de conteúdo, jornalismo e qualificação para o setor de gastronomia e restaurantes. Programas, entrevistas, cursos e eventos ao vivo com quem entende do negócio." />
+  <meta name="theme-color" content="#e63946" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="WeFood TV — O canal da gastronomia" />
+  <meta property="og:description" content="Programas, entrevistas, cursos e eventos ao vivo para profissionais e apaixonados por gastronomia." />
+  <meta property="og:locale" content="pt_BR" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>" />
+</head>
+<body>
+  <!-- ===== Top bar ===== -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__item">🔴 AO VIVO agora: <strong>Cozinha em Movimento</strong></span>
+      <div class="topbar__social" aria-label="Redes sociais">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="YouTube">YouTube</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header / Nav ===== -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#topo" class="logo" aria-label="WeFood TV — página inicial">
+        <span class="logo__mark">WeFood</span><span class="logo__tv">TV</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#programas">Programas</a>
+        <a href="#apresentadores">Apresentadores</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#assine" class="btn btn--ghost">Entrar</a>
+        <a href="#assine" class="btn btn--primary">Assine</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="eyebrow">O canal da gastronomia</span>
+        <h1 class="hero__title">Conteúdo que alimenta o seu <em>negócio</em>.</h1>
+        <p class="hero__lead">
+          Jornalismo, entrevistas, programas e cursos com chefs, empreendedores e
+          especialistas do setor de restaurantes. Tudo num só lugar, sob demanda e ao vivo.
+        </p>
+        <div class="hero__cta">
+          <a href="#assine" class="btn btn--primary btn--lg">Comece a assistir</a>
+          <a href="#programas" class="btn btn--outline btn--lg">▶ Ver programas</a>
+        </div>
+        <ul class="hero__stats">
+          <li><strong>+120</strong><span>episódios</span></li>
+          <li><strong>+40</strong><span>convidados</span></li>
+          <li><strong>12</strong><span>programas</span></li>
+        </ul>
+      </div>
+      <div class="hero__card">
+        <div class="player">
+          <div class="player__thumb">
+            <span class="player__badge">🔴 AO VIVO</span>
+            <button class="player__play" aria-label="Assistir agora">▶</button>
+          </div>
+          <div class="player__meta">
+            <p class="player__title">Cozinha em Movimento</p>
+            <p class="player__sub">Bastidores de uma cozinha profissional de alta rotação</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Categorias ===== -->
+  <section class="strip">
+    <div class="container strip__inner">
+      <span class="strip__label">Explore por tema</span>
+      <div class="chips">
+        <a href="#programas" class="chip">Gestão</a>
+        <a href="#programas" class="chip">Alta Gastronomia</a>
+        <a href="#programas" class="chip">Confeitaria</a>
+        <a href="#programas" class="chip">Empreendedorismo</a>
+        <a href="#programas" class="chip">Bar &amp; Coquetelaria</a>
+        <a href="#programas" class="chip">Sustentabilidade</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Programas ===== -->
+  <section class="section" id="programas">
+    <div class="container">
+      <header class="section__head">
+        <div>
+          <span class="eyebrow">Nossa grade</span>
+          <h2 class="section__title">Programas em destaque</h2>
+        </div>
+        <a href="#agenda" class="section__link">Ver programação completa →</a>
+      </header>
+
+      <div class="grid grid--cards">
+        <article class="card">
+          <div class="card__media" data-emoji="🔥"><span class="card__tag">Gestão</span></div>
+          <div class="card__body">
+            <h3 class="card__title">Fogo Alto</h3>
+            <p class="card__text">Conversas sem rodeios sobre o que faz um restaurante dar certo — do custo do prato à cultura da equipe.</p>
+            <span class="card__foot">Temporada 3 · 24 episódios</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__media" data-emoji="🍷"><span class="card__tag">Alta Gastronomia</span></div>
+          <div class="card__body">
+            <h3 class="card__title">Mesa de Chef</h3>
+            <p class="card__text">Grandes nomes da cozinha abrem suas receitas, sua história e sua visão sobre o futuro da gastronomia.</p>
+            <span class="card__foot">Temporada 2 · 16 episódios</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__media" data-emoji="📊"><span class="card__tag">Negócios</span></div>
+          <div class="card__body">
+            <h3 class="card__title">Ponto de Equilíbrio</h3>
+            <p class="card__text">O lado do negócio: finanças, marketing e franquias explicados por quem vive o setor todos os dias.</p>
+            <span class="card__foot">Temporada 1 · 12 episódios</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__media" data-emoji="🧁"><span class="card__tag">Confeitaria</span></div>
+          <div class="card__body">
+            <h3 class="card__title">Doce Precisão</h3>
+            <p class="card__text">Técnica, criatividade e negócio no universo da confeitaria artesanal e da alta pâtisserie.</p>
+            <span class="card__foot">Temporada 2 · 18 episódios</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__media" data-emoji="🍸"><span class="card__tag">Bar</span></div>
+          <div class="card__body">
+            <h3 class="card__title">Na Balada da Coqueteleira</h3>
+            <p class="card__text">Bartenders premiados revelam drinks autorais, tendências e a operação por trás de um bar lucrativo.</p>
+            <span class="card__foot">Temporada 1 · 10 episódios</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__media" data-emoji="🌱"><span class="card__tag">Sustentabilidade</span></div>
+          <div class="card__body">
+            <h3 class="card__title">Da Terra ao Prato</h3>
+            <p class="card__text">Produção responsável, aproveitamento integral e o compromisso do setor com um futuro mais verde.</p>
+            <span class="card__foot">Temporada 1 · 8 episódios</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Apresentadores ===== -->
+  <section class="section section--alt" id="apresentadores">
+    <div class="container">
+      <header class="section__head">
+        <div>
+          <span class="eyebrow">Quem apresenta</span>
+          <h2 class="section__title">Vozes que entendem do assunto</h2>
+        </div>
+      </header>
+
+      <div class="grid grid--hosts">
+        <figure class="host">
+          <div class="host__avatar" data-initials="MA"></div>
+          <figcaption>
+            <h3 class="host__name">Marina Alves</h3>
+            <p class="host__role">Chef &amp; consultora de operações</p>
+          </figcaption>
+        </figure>
+        <figure class="host">
+          <div class="host__avatar" data-initials="RC"></div>
+          <figcaption>
+            <h3 class="host__name">Rafael Costa</h3>
+            <p class="host__role">Jornalista de gastronomia</p>
+          </figcaption>
+        </figure>
+        <figure class="host">
+          <div class="host__avatar" data-initials="JB"></div>
+          <figcaption>
+            <h3 class="host__name">Juliana Braga</h3>
+            <p class="host__role">Confeiteira &amp; empreendedora</p>
+          </figcaption>
+        </figure>
+        <figure class="host">
+          <div class="host__avatar" data-initials="PT"></div>
+          <figcaption>
+            <h3 class="host__name">Pedro Tavares</h3>
+            <p class="host__role">Especialista em franquias</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Agenda / Programação ===== -->
+  <section class="section" id="agenda">
+    <div class="container">
+      <header class="section__head">
+        <div>
+          <span class="eyebrow">Ao vivo &amp; agenda</span>
+          <h2 class="section__title">Programação da semana</h2>
+        </div>
+        <a href="#assine" class="section__link">Receber lembretes →</a>
+      </header>
+
+      <div class="schedule">
+        <div class="schedule__row schedule__row--live">
+          <span class="schedule__day">Hoje</span>
+          <span class="schedule__time">20h00</span>
+          <span class="schedule__show">Cozinha em Movimento <em>· ao vivo</em></span>
+          <span class="schedule__badge">🔴 AO VIVO</span>
+        </div>
+        <div class="schedule__row">
+          <span class="schedule__day">Qua</span>
+          <span class="schedule__time">19h30</span>
+          <span class="schedule__show">Fogo Alto — Como precificar o cardápio</span>
+          <a href="#assine" class="schedule__badge schedule__badge--soft">Lembrar</a>
+        </div>
+        <div class="schedule__row">
+          <span class="schedule__day">Qui</span>
+          <span class="schedule__time">21h00</span>
+          <span class="schedule__show">Mesa de Chef com convidado especial</span>
+          <a href="#assine" class="schedule__badge schedule__badge--soft">Lembrar</a>
+        </div>
+        <div class="schedule__row">
+          <span class="schedule__day">Sex</span>
+          <span class="schedule__time">18h00</span>
+          <span class="schedule__show">Na Balada da Coqueteleira — Drinks de verão</span>
+          <a href="#assine" class="schedule__badge schedule__badge--soft">Lembrar</a>
+        </div>
+        <div class="schedule__row">
+          <span class="schedule__day">Sáb</span>
+          <span class="schedule__time">11h00</span>
+          <span class="schedule__show">Doce Precisão — Masterclass de macarons</span>
+          <a href="#assine" class="schedule__badge schedule__badge--soft">Lembrar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Cursos ===== -->
+  <section class="section section--dark" id="cursos">
+    <div class="container">
+      <header class="section__head">
+        <div>
+          <span class="eyebrow eyebrow--light">Educação continuada</span>
+          <h2 class="section__title">Cursos e qualificação</h2>
+        </div>
+      </header>
+
+      <div class="grid grid--courses">
+        <article class="course">
+          <span class="course__level">Iniciante</span>
+          <h3 class="course__title">Gestão financeira para restaurantes</h3>
+          <p class="course__text">Do fluxo de caixa ao CMV: monte um restaurante que fecha as contas no azul.</p>
+          <ul class="course__meta"><li>6 módulos</li><li>4h de vídeo</li><li>Certificado</li></ul>
+        </article>
+        <article class="course">
+          <span class="course__level">Intermediário</span>
+          <h3 class="course__title">Cardápio de engenharia lucrativa</h3>
+          <p class="course__text">Aprenda a desenhar um menu que vende mais e desperdiça menos.</p>
+          <ul class="course__meta"><li>5 módulos</li><li>3h de vídeo</li><li>Certificado</li></ul>
+        </article>
+        <article class="course">
+          <span class="course__level">Avançado</span>
+          <h3 class="course__title">Liderança de cozinha de alta performance</h3>
+          <p class="course__text">Cultura, escala e treinamento de equipes em operações de alto volume.</p>
+          <ul class="course__meta"><li>8 módulos</li><li>6h de vídeo</li><li>Certificado</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Sobre ===== -->
+  <section class="section" id="sobre">
+    <div class="container about">
+      <div class="about__text">
+        <span class="eyebrow">Sobre o canal</span>
+        <h2 class="section__title">Feito para quem vive de gastronomia</h2>
+        <p>
+          O <strong>WeFood TV</strong> é o canal de conteúdo, jornalismo e qualificação para o
+          setor de gastronomia e restaurantes. Damos voz a chefs, empreendedores e
+          especialistas para mostrar, na prática, o que faz um negócio de comida prosperar.
+        </p>
+        <p>
+          Da cozinha à gestão, do salão à mesa — nossa missão é <em>informar, inspirar e
+          capacitar</em> quem transforma comida em experiência e negócio.
+        </p>
+        <a href="#assine" class="btn btn--primary">Fazer parte</a>
+      </div>
+      <ul class="about__pillars">
+        <li><span class="about__icon">🎬</span><div><strong>Conteúdo original</strong><p>Programas produzidos com quem faz o setor acontecer.</p></div></li>
+        <li><span class="about__icon">🎓</span><div><strong>Qualificação</strong><p>Cursos e masterclasses com certificado.</p></div></li>
+        <li><span class="about__icon">📡</span><div><strong>Ao vivo</strong><p>Eventos, debates e bastidores em tempo real.</p></div></li>
+        <li><span class="about__icon">🤝</span><div><strong>Comunidade</strong><p>Uma rede de profissionais que crescem juntos.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== Assine (CTA + Newsletter) ===== -->
+  <section class="cta" id="assine">
+    <div class="container cta__inner">
+      <div class="cta__text">
+        <h2 class="cta__title">Assista onde e quando quiser</h2>
+        <p class="cta__lead">Assine o WeFood TV e tenha acesso a todos os programas, cursos e transmissões ao vivo. Cancele quando quiser.</p>
+      </div>
+      <form class="cta__form" id="signupForm" novalidate>
+        <label class="sr-only" for="email">Seu e-mail</label>
+        <input type="email" id="email" name="email" placeholder="seu@email.com" required autocomplete="email" />
+        <button type="submit" class="btn btn--primary btn--lg">Quero assinar</button>
+        <p class="cta__note" id="formNote" role="status" aria-live="polite">Sem compromisso. Comece com 7 dias grátis.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#topo" class="logo logo--footer"><span class="logo__mark">WeFood</span><span class="logo__tv">TV</span></a>
+        <p>O canal da gastronomia e do negócio de restaurantes.</p>
+      </div>
+      <nav class="footer__col" aria-label="Conteúdo">
+        <h4>Conteúdo</h4>
+        <a href="#programas">Programas</a>
+        <a href="#apresentadores">Apresentadores</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#cursos">Cursos</a>
+      </nav>
+      <nav class="footer__col" aria-label="Institucional">
+        <h4>Institucional</h4>
+        <a href="#sobre">Sobre</a>
+        <a href="#assine">Assine</a>
+        <a href="#">Trabalhe conosco</a>
+        <a href="#">Contato</a>
+      </nav>
+      <nav class="footer__col" aria-label="Redes sociais">
+        <h4>Siga o canal</h4>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+        <a href="#">LinkedIn</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <span>© <span id="year"></span> WeFood TV. Todos os direitos reservados.</span>
+        <span class="footer__legal"><a href="#">Termos</a> · <a href="#">Privacidade</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
